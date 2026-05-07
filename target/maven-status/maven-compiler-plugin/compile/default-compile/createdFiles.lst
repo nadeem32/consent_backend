@@ -1,0 +1,9 @@
+com\example\patientconsent\dto\ConsentRequestDTO.class
+com\example\patientconsent\controller\PatientController.class
+com\example\patientconsent\entity\Patient.class
+com\example\patientconsent\dto\PatientRegistrationDTO.class
+com\example\patientconsent\config\CorsConfig.class
+com\example\patientconsent\entity\ConsentPerson.class
+com\example\patientconsent\PatientConsentApplication.class
+com\example\patientconsent\repository\PatientRepository.class
+com\example\patientconsent\config\CorsConfig$1.class
